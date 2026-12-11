@@ -1,6 +1,6 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "installCommand": "npm install --prefix pantalla_1_timeline && npm install --prefix pantalla_2_armas && npm install --prefix pantalla_3_terrorismo && npm install --prefix pantalla_4_divisiones",
+  "installCommand": "node scripts/install-vercel.mjs",
   "buildCommand": "npm run build:vercel",
   "outputDirectory": "dist",
   "trailingSlash": true,
