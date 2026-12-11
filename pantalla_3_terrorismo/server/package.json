@@ -1,0 +1,12 @@
+{
+  "name": "terrorismo-cms-server",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "cms": "node index.mjs"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3"
+  }
+}

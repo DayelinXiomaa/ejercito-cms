@@ -1,0 +1,124 @@
+[
+  {
+    "slideNumero": 1,
+    "pdfSlide": 2,
+    "badge": "HISTORIAL DE COMANDO • 2008 A 2011",
+    "periodo": "2008 – 2011",
+    "commanders": [
+      {
+        "grado": "GRAL BRIG",
+        "nombre": "R. FLORES C.",
+        "periodo": "ENE 2008 – DIC 2008",
+        "foto": "/assets/divisiones/iv_de_cmdtes/cmdte_p2_1.jpeg?v=2"
+      },
+      {
+        "grado": "GRAL DIV",
+        "nombre": "R. MONCADA N.",
+        "periodo": "ENE 2009 – DIC 2009",
+        "foto": "/assets/divisiones/iv_de_cmdtes/cmdte_p2_2.jpeg?v=2"
+      },
+      {
+        "grado": "GRAL DIV",
+        "nombre": "L. CABRERA P.",
+        "periodo": "ENE 2010 – DIC 2010",
+        "foto": "/assets/divisiones/iv_de_cmdtes/cmdte_p2_3.jpeg?v=2"
+      },
+      {
+        "grado": "GRAL DIV",
+        "nombre": "V. MONTES B.",
+        "periodo": "ENE 2011 – DIC 2011",
+        "foto": "/assets/divisiones/iv_de_cmdtes/cmdte_p2_4.jpeg?v=2"
+      }
+    ]
+  },
+  {
+    "slideNumero": 2,
+    "pdfSlide": 3,
+    "badge": "HISTORIAL DE COMANDO • 2012 A 2014",
+    "periodo": "2012 – 2014",
+    "commanders": [
+      {
+        "grado": "GRAL DIV",
+        "nombre": "R. HURTADO M.",
+        "periodo": "ENE 2012 – MAY 2012",
+        "foto": "/assets/divisiones/iv_de_cmdtes/cmdte_p3_1.jpeg?v=2"
+      },
+      {
+        "grado": "GRAL BRIG",
+        "nombre": "C. DIAZ P.",
+        "periodo": "JUN 2012 – OCT 2013",
+        "foto": "/assets/divisiones/iv_de_cmdtes/cmdte_p3_2.jpeg?v=2"
+      },
+      {
+        "grado": "GRAL DIV",
+        "nombre": "R. FLORES C.",
+        "periodo": "NOV 2013 – DIC 2013",
+        "foto": "/assets/divisiones/iv_de_cmdtes/cmdte_p3_3.jpeg?v=2"
+      },
+      {
+        "grado": "GRAL DIV",
+        "nombre": "L. LONGA L.",
+        "periodo": "ENE 2014 – JUN 2014",
+        "foto": "/assets/divisiones/iv_de_cmdtes/cmdte_p3_4.jpeg?v=2"
+      }
+    ]
+  },
+  {
+    "slideNumero": 3,
+    "pdfSlide": 4,
+    "badge": "HISTORIAL DE COMANDO • 2014 A 2019",
+    "periodo": "2014 – 2019",
+    "commanders": [
+      {
+        "grado": "GRAL DIV",
+        "nombre": "W. ASTUDILLO S.",
+        "periodo": "JUL 2014 – DIC 2015",
+        "foto": "/assets/divisiones/iv_de_cmdtes/cmdte_p4_1.jpeg?v=2"
+      },
+      {
+        "grado": "GRAL BRIG",
+        "nombre": "F. ACOSTA R.",
+        "periodo": "ENE 2016 – SET 2016",
+        "foto": "/assets/divisiones/iv_de_cmdtes/cmdte_p4_2.jpeg?v=2"
+      },
+      {
+        "grado": "GRAL DIV",
+        "nombre": "M. GOMEZ DE LA TORRES A.",
+        "periodo": "OCT 2016 – OCT 2018",
+        "foto": "/assets/divisiones/iv_de_cmdtes/cmdte_p4_3.jpeg?v=2"
+      },
+      {
+        "grado": "GRAL DIV",
+        "nombre": "A. VILLARROEL R.",
+        "periodo": "NOV 2018 – DIC 2019",
+        "foto": "/assets/divisiones/iv_de_cmdtes/cmdte_p4_4.jpeg?v=2"
+      }
+    ]
+  },
+  {
+    "slideNumero": 4,
+    "pdfSlide": 5,
+    "badge": "HISTORIAL DE COMANDO • 2019 A 2025",
+    "periodo": "2019 – 2025",
+    "commanders": [
+      {
+        "grado": "GRAL DIV",
+        "nombre": "O. RIOS A.",
+        "periodo": "DIC 2019 – DIC 2021",
+        "foto": "/assets/divisiones/iv_de_cmdtes/cmdte_p5_1.jpeg?v=2"
+      },
+      {
+        "grado": "GRAL DIV",
+        "nombre": "M. GONZALES B.",
+        "periodo": "ENE 2022 – DIC 2023",
+        "foto": "/assets/divisiones/iv_de_cmdtes/cmdte_p5_2.jpeg?v=2"
+      },
+      {
+        "grado": "GRAL DIV",
+        "nombre": "H. MOLINA C.",
+        "periodo": "ENE 2024 – DIC 2025",
+        "foto": "/assets/divisiones/iv_de_cmdtes/cmdte_p5_3.jpeg?v=2"
+      }
+    ]
+  }
+]

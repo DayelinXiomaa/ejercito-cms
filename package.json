@@ -1,0 +1,10 @@
+{
+  "name": "mvp-ejercito-portal",
+  "private": true,
+  "scripts": {
+    "build:vercel": "node scripts/build-vercel.mjs"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3"
+  }
+}

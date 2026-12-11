@@ -1,0 +1,56 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Node dependencies
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+Thumbs.db
+
+# Android & Capacitor build artifacts
+.gradle/
+build/
+**/android/app/build/
+**/android/.gradle/
+**/android/build/
+apks/
+*.apk
+
+# Video & Large Multimedia files (Videos are stored on TV storage or USB, not in Git)
+*.mp4
+*.mp4.bak
+*.avi
+*.mov
+*.wmv
+*.mkv
+*.webm
+videos_para_tv/
+backups_videos/
+_legacy_mvp/
+**/translations_cache.json
+
+.vercel
+mvp_ejercito-main/
+*/android/
+scratch/
+tests/
+*.db
+*.db-journal

@@ -1,0 +1,17 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "installCommand": "npm install --prefix pantalla_1_timeline && npm install --prefix pantalla_2_armas && npm install --prefix pantalla_3_terrorismo && npm install --prefix pantalla_4_divisiones",
+  "buildCommand": "npm run build:vercel",
+  "outputDirectory": "dist",
+  "trailingSlash": true,
+  "rewrites": [
+    { "source": "/timeline", "destination": "/timeline/index.html" },
+    { "source": "/timeline/", "destination": "/timeline/index.html" },
+    { "source": "/armas", "destination": "/armas/index.html" },
+    { "source": "/armas/", "destination": "/armas/index.html" },
+    { "source": "/terrorismo", "destination": "/terrorismo/index.html" },
+    { "source": "/terrorismo/", "destination": "/terrorismo/index.html" },
+    { "source": "/divisiones", "destination": "/divisiones/index.html" },
+    { "source": "/divisiones/", "destination": "/divisiones/index.html" }
+  ]
+}

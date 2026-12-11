@@ -1,0 +1,86 @@
+@import "tailwindcss";
+
+/* ============================================
+   KIOSK MUSEUM BASE STYLES — PANTALLA 2 (ARMAS Y SERVICIOS)
+   PALETA: VERDE MILITAR / CAMUFLAJE
+   ============================================ */
+
+* {
+  -webkit-touch-callout: none;
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+  -webkit-user-drag: none;
+}
+
+img {
+  -webkit-user-drag: none;
+  user-select: none;
+  pointer-events: auto;
+}
+
+html, body, #root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  min-height: 100dvh;
+  overflow: hidden;
+  background: #030A06;
+  color: #f1f5f9;
+  font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  touch-action: pan-x pan-y;
+}
+
+.kiosk-scroll {
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(16,185,129,0.3) transparent;
+  transform: translateZ(0);
+  will-change: scroll-position;
+}
+.kiosk-scroll::-webkit-scrollbar { width: 6px; }
+.kiosk-scroll::-webkit-scrollbar-track { background: transparent; }
+.kiosk-scroll::-webkit-scrollbar-thumb { background: rgba(16,185,129,0.4); border-radius: 3px; }
+
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+/* Optimización para Smart TV / MediaTek: anular backdrop-filter en runtime para fluidez a 60fps */
+.backdrop-blur-2xl,
+.backdrop-blur-xl,
+.backdrop-blur-lg,
+.backdrop-blur-md,
+.backdrop-blur-sm,
+.backdrop-blur {
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+
+.kiosk-grid-item {
+  content-visibility: auto;
+  contain-intrinsic-size: 240px;
+}
+
+@keyframes fade-in {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in { animation: fade-in 0.25s ease-out both; }
+
+.touch-active:active {
+  transform: scale(0.97);
+  transition: transform 100ms ease;
+}
+
+.high-contrast-mode { filter: contrast(1.4) brightness(1.1); }
+.large-text-mode { font-size: 120%; }
+
+/* MediaTek / Kiosk Video Optimization: suspend background heavy DOM painting while modal is open */
+body.video-modal-open main,
+body.video-modal-open header {
+  visibility: hidden !important;
+  pointer-events: none !important;
+}

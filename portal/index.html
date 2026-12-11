@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ejército del Perú • Museo Virtual & CMS</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <style>
+      * { box-sizing: border-box; margin: 0; padding: 0; }
+      body {
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        background: radial-gradient(circle at 20% 10%, rgba(16, 185, 129, 0.14), transparent 45%),
+                    radial-gradient(circle at 80% 90%, rgba(6, 78, 59, 0.25), transparent 50%),
+                    #030a06;
+        color: #f1f5f9;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+      }
+      .container {
+        max-width: 1180px;
+        width: 100%;
+        margin: 0 auto;
+        padding: 36px 24px 48px;
+        flex: 1;
+      }
+      .hero {
+        text-align: center;
+        margin-bottom: 36px;
+      }
+      .shield-wrap {
+        width: 84px;
+        height: 84px;
+        margin: 0 auto 16px;
+        border-radius: 9999px;
+        background: linear-gradient(180deg, #052e16, #059669);
+        padding: 3px;
+        box-shadow: 0 20px 45px rgba(16, 185, 129, 0.2);
+      }
+      .shield-inner {
+        width: 100%;
+        height: 100%;
+        border-radius: 9999px;
+        background: #040d07;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border: 1px solid rgba(52, 211, 153, 0.45);
+      }
+      .shield-inner img {
+        width: 52px;
+        height: 52px;
+        object-fit: contain;
+      }
+      .badge {
+        display: inline-block;
+        font-size: 11px;
+        font-weight: 800;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        color: #6ee7b7;
+        background: rgba(6, 78, 59, 0.55);
+        border: 1px solid rgba(16, 185, 129, 0.35);
+        padding: 5px 14px;
+        border-radius: 9999px;
+        margin-bottom: 12px;
+      }
+      h1 {
+        font-size: clamp(1.75rem, 3vw, 2.5rem);
+        font-weight: 900;
+        letter-spacing: -0.02em;
+        color: #ffffff;
+        margin-bottom: 8px;
+      }
+      .subtitle {
+        color: #94a3b8;
+        font-size: 0.95rem;
+        max-width: 680px;
+        margin: 0 auto;
+        line-height: 1.5;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+        gap: 20px;
+        margin-bottom: 28px;
+      }
+      .card {
+        background: rgba(15, 23, 42, 0.85);
+        border: 1px solid rgba(51, 65, 85, 0.8);
+        border-radius: 22px;
+        padding: 22px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        gap: 18px;
+        backdrop-filter: blur(12px);
+        transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+      }
+      .card:hover {
+        transform: translateY(-3px);
+        border-color: rgba(16, 185, 129, 0.55);
+        box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45);
+      }
+      .card-tag {
+        font-size: 10px;
+        font-weight: 800;
+        text-transform: uppercase;
+        letter-spacing: 0.12em;
+        color: #34d399;
+        margin-bottom: 6px;
+      }
+      .card h2 {
+        font-size: 1.2rem;
+        font-weight: 800;
+        color: #ffffff;
+        margin-bottom: 8px;
+      }
+      .card p {
+        font-size: 0.86rem;
+        color: #94a3b8;
+        line-height: 1.45;
+      }
+      .actions {
+        display: flex;
+        flex-direction: column;
+        gap: 9px;
+      }
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        padding: 11px 14px;
+        border-radius: 13px;
+        font-size: 0.82rem;
+        font-weight: 800;
+        text-decoration: none;
+        transition: filter 0.15s ease, transform 0.12s ease;
+        cursor: pointer;
+      }
+      .btn:hover { filter: brightness(1.1); }
+      .btn:active { transform: scale(0.98); }
+      .btn-primary {
+        background: linear-gradient(90deg, #14532d, #047857);
+        color: #ffffff;
+        border: 1px solid rgba(52, 211, 153, 0.45);
+      }
+      .btn-secondary {
+        background: rgba(2, 6, 23, 0.85);
+        color: #cbd5e1;
+        border: 1px solid rgba(71, 85, 105, 0.7);
+      }
+      .audit-box {
+        background: rgba(15, 23, 42, 0.9);
+        border: 1px solid rgba(16, 185, 129, 0.35);
+        border-radius: 22px;
+        padding: 24px;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 20px;
+      }
+      .audit-info h3 {
+        font-size: 1.1rem;
+        font-weight: 900;
+        color: #ffffff;
+        margin-bottom: 6px;
+      }
+      .audit-info p {
+        font-size: 0.86rem;
+        color: #94a3b8;
+        max-width: 680px;
+        line-height: 1.5;
+      }
+      .roles {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-top: 12px;
+      }
+      .role-pill {
+        font-size: 12px;
+        padding: 6px 12px;
+        border-radius: 10px;
+        background: rgba(2, 6, 23, 0.85);
+        border: 1px solid rgba(51, 65, 85, 0.8);
+        color: #e2e8f0;
+      }
+      .role-pill strong { color: #34d399; }
+      .role-pill.principal strong { color: #c084fc; }
+      code {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+        background: rgba(15, 23, 42, 0.9);
+        padding: 2px 6px;
+        border-radius: 6px;
+        color: #6ee7b7;
+      }
+      footer {
+        text-align: center;
+        padding: 18px;
+        font-size: 12px;
+        color: #64748b;
+        border-top: 1px solid rgba(30, 41, 59, 0.7);
+      }
+    </style>
+  </head>
+  <body>
+    <main class="container">
+      <section class="hero">
+        <div class="shield-wrap">
+          <div class="shield-inner">
+            <img src="/assets/escudo_ejercito_peru.png" alt="Escudo Ejército del Perú" onerror="this.style.display='none'" />
+          </div>
+        </div>
+        <span class="badge">Ejército del Perú • Sistema Integral Kiosko &amp; CMS</span>
+        <h1>Portal Unificado de Pantallas Interactivas</h1>
+        <p class="subtitle">
+          Acceda a las 4 pantallas interactivas del museo virtual y a su panel de administración con control de roles y módulo unificado de auditoría.
+        </p>
+      </section>
+
+      <section class="grid">
+        <article class="card">
+          <div>
+            <div class="card-tag">Pantalla 1</div>
+            <h2>Línea del Tiempo</h2>
+            <p>Hitos históricos del Ejército del Perú en formato interactivo multilingüe (ES / EN / QU).</p>
+          </div>
+          <div class="actions">
+            <a class="btn btn-primary" href="/timeline/">Abrir Pantalla 1</a>
+            <a class="btn btn-secondary" href="/timeline/#/admin">Admin / Auditoría (P1)</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div>
+            <div class="card-tag">Pantalla 2</div>
+            <h2>Armas y Servicios</h2>
+            <p>Galería de Armas, Servicios, Comandantes Generales y Comando Conjunto de las FF.AA.</p>
+          </div>
+          <div class="actions">
+            <a class="btn btn-primary" href="/armas/">Abrir Pantalla 2</a>
+            <a class="btn btn-secondary" href="/armas/#/admin">Admin / Auditoría (P2)</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div>
+            <div class="card-tag">Pantalla 3</div>
+            <h2>Terrorismo y Pacificación</h2>
+            <p>Operaciones militares, cronología histórica y archivos periodísticos de pacificación nacional.</p>
+          </div>
+          <div class="actions">
+            <a class="btn btn-primary" href="/terrorismo/">Abrir Pantalla 3</a>
+            <a class="btn btn-secondary" href="/terrorismo/#/admin">Admin / Auditoría (P3)</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div>
+            <div class="card-tag">Pantalla 4</div>
+            <h2>Divisiones del Ejército</h2>
+            <p>Mapa territorial interactivo, divisiones, brigadas y organigramas de unidades.</p>
+          </div>
+          <div class="actions">
+            <a class="btn btn-primary" href="/divisiones/">Abrir Pantalla 4</a>
+            <a class="btn btn-secondary" href="/divisiones/#/admin">Admin / Auditoría (P4)</a>
+          </div>
+        </article>
+      </section>
+
+      <section class="audit-box">
+        <div class="audit-info">
+          <h3>Control de Accesos, Roles y Auditoría Centralizada</h3>
+          <p>
+            Todas las pantallas registran cada ingreso y salida (usuario, rol, pantalla, fecha, hora de inicio/fin, duración y cierre automático por inactividad).
+            Los registros se comparten entre las 4 pantallas de este portal y pueden descargarse en formato <strong>Tabla Excel (.xls)</strong>, CSV o PDF.
+          </p>
+          <div class="roles">
+            <div class="role-pill">
+              <strong>Admin Normal:</strong> Usuario <code>admin</code> / Clave <code>admin123</code> (Solo edición de contenido)
+            </div>
+            <div class="role-pill principal">
+              <strong>Admin Principal:</strong> Usuario <code>admin_principal</code> / Clave <code>admin123</code> (Edición + Auditoría)
+            </div>
+          </div>
+        </div>
+        <div>
+          <a class="btn btn-primary" href="/armas/#/admin" style="padding: 14px 22px; font-size: 0.9rem;">
+            Ir al Panel / Auditoría
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      Ejército del Perú • CMS &amp; Control de Accesos • Despliegue Unificado Web
+    </footer>
+  </body>
+</html>
